@@ -4,7 +4,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Infrastructure
 
-- [ ] Switch to 2.1.x.x SemVer release tagging.
+- [x] Switch to 2.1.x.x SemVer release tagging.
 - [ ] Announce LTS.
 
 ## Requirements
