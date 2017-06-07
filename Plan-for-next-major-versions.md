@@ -9,8 +9,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Requirements
 
-- [x] Raise requirements to PHP 5.6. See https://github.com/yiisoft/yii2/issues/11397
-- [ ] Raise requirements to PHP 7.1
+- [ ] Raise requirements to PHP 7.1. See https://github.com/yiisoft/yii2/issues/11397
 - [x] Remove everything marked as `@deprecated`.
 - [ ] Use `password_hash()` instead of Security methods for passwords.
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
@@ -26,17 +25,14 @@ Do not attempt to solve clientside issues in the core.
 - Extract PJAX into independent package or drop completely.
 - If there's high demand on keep assets support, implement as an independent package.
 
-# 2.2
-
-## Requirements
-
-- Raise requirements to PHP 7 (it will be in Ubuntu LTS this summer). Still not decided.
-
 ## Security
 
 - Remove custom random number generation in favor of what's in PHP 7.
 - Remove custom bcrypt password hashing in favor of what's in PHP 7.
 
+# 2.2
+
+To be decided.
 
 # Not decided which release it should be in
 
