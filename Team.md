@@ -24,22 +24,24 @@
 - member since Nov 2015
 - Core framework development
 
-## Boudewijn Vahrmeijer, [@dynasource](https://github.com/dynasource)
+### Boudewijn Vahrmeijer, [@dynasource](https://github.com/dynasource)
 
 - Netherlands
 - member since Oct 2016
 - Core framework development
 
-## Alexey Rogachev, [@arogachev](https://github.com/arogachev)
+### Konstantin Sirotkin, [@beowulfenator](https://github.com/beowulfenator)
+
+- Kiev, Ukraine
+- ElasticSearch extension maintenance
+
+## Inactive members
+
+### Alexey Rogachev, [@arogachev](https://github.com/arogachev)
 
 - Petropavl, Kazakhstan
 - member since Mar 2017
 - Core framework development
-
-## Konstantin Sirotkin, [@beowulfenator](https://github.com/beowulfenator)
-
-- Kiev, Ukraine
-- ElasticSearch extension maintenance
 
 ### Maurizio Domba Cerin, [@mdomba](https://github.com/mdomba)
 
