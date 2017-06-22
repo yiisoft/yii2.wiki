@@ -10,8 +10,12 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Requirements
 
-- [ ] Raise requirements to PHP 7.1. See https://github.com/yiisoft/yii2/issues/11397
-- [x] Remove everything marked as `@deprecated`.
+- [ ] [Raise requirements to PHP 7.1](https://github.com/yiisoft/yii2/issues/11397).
+- [ ] Drop HHVM support.
+
+## Cleanup
+
+- [ ] Remove everything marked as `@deprecated`.
 - [ ] Use `password_hash()` instead of Security methods for passwords.
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
 
@@ -32,9 +36,12 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Databases
 
+- [ ] Implement `change()` for migrations.
 - [ ] Move MSSQL into extension.
 - [ ] Move Oracle into extension.
 - [ ] Remove Cubrid support.
+- [ ] Implement upsert.
+- [ ] Implement batch w/ ignore.
 
 ## Logging
 
@@ -44,6 +51,16 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 ## Request
 
 - [ ] Add `$request->getFile($name)` that returns `UploadedFile` instance.
+
+## Features
+
+- [ ] Introduce configuration manager.
+
+## App templates
+
+- [ ] Implement API template.
+- [ ] Implement more sophisticated basic template.
+- [ ] Drop advanced template?
 
 # 2.2
 
