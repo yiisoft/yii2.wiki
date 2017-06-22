@@ -5,6 +5,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 ## Infrastructure
 
 - [x] Switch to 2.1.x.x SemVer release tagging.
+- [ ] Soft-deprecate 2.0 after releasing 2.1 (no new features, bugfixes only).
 - [ ] Announce LTS.
 
 ## Requirements
@@ -16,34 +17,48 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Client side
 
-Do not attempt to solve clientside issues in the core.
-
-- Move `MaskedInput` into separate repository or remove it.
-- Make fxp composer plugin optional. Describe how to use bower (or phpbower), npm in official docs.
-- Move console asset compressor out of the core. Describe grunt/gulp workflow.
-- Remove dependencies on any clientside libraries.
-- Extract PJAX into independent package or drop completely.
-- If there's high demand on keep assets support, implement as an independent package.
+- [ ] [Re-write Gii JavaScript not to use jQuery](https://github.com/yiisoft/yii2-gii/issues/282).
+- [ ] [Re-write Debug JavaScript not to use jQuery](https://github.com/yiisoft/yii2-debug/issues/246).
+- [ ] Make core jQuery-free.
+- [ ] Move `MaskedInput` into separate repository or remove it.
+- [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
+- [ ] Remove dependencies on any clientside libraries.
+- [ ] Extract PJAX into extension.
 
 ## Security
 
-- Remove custom random number generation in favor of what's in PHP 7.
-- Remove custom bcrypt password hashing in favor of what's in PHP 7.
+- [ ] Remove custom random number generation in favor of what's in PHP 7.
+- [ ] Remove custom bcrypt password hashing in favor of what's in PHP 7.
+
+## Databases
+
+- [ ] Move MSSQL into extension.
+- [ ] Move Oracle into extension.
+- [ ] Remove Cubrid support.
+
+## Logging
+
+- [ ] Separate profiling and logging.
+- [ ] Check if we can drop our own logging in favor of Monolog.
+
+## Request
+
+- [ ] Add `$request->getFile($name)` that returns `UploadedFile` instance.
 
 # 2.2
 
-To be decided.
+- [ ] Consider introducing PHP 7 strict scalar types everywhere.
 
-# Not decided which release it should be in
+# Random ideas
 
 ## Core
 
 - Merge `components` and DI container configs.
 - More interfaces, stricter type hinting.
 - See if it's possible to use [SuperClosure](https://github.com/jeremeamia/super_closure) to simplify serialization code / solve quirks.
-- Try to use traits + events instead of behaviors and drop behaviors.
+- Keep behaviors. It's not possible to attach traits runtime.
 - [finalize classes where possible](https://ocramius.github.io/blog/when-to-declare-classes-final/).
-- When triggering events, pass data as a separate argument insted of a part of event object (commonly referred to as inconvenient).
+- When triggering events, pass data as a separate argument instead of a part of event object (commonly referred to as inconvenient).
 - Extract `findIdentityByAccessToken` from `IdentityInterface` (looks weird when it's not implemented in all web apps).
 - Try to eliminate `Object` and `Component` turning these into traits. Could extract AccessorTrait, EventTrait etc. Alternatively we can drop accessors. Will get [PSR-2](https://github.com/yiisoft/yii2/issues/11956) and stricter interfaces in exchange additionally to possibility to get more performance.
 - Decouple routing from controllers and modules. Allow specifying any class method as a callback for a matching route.
@@ -85,10 +100,6 @@ Consider PSR-7 compatible middleware.
 ## Decoupling
 
 Consider decoupling components from framework making them general purpose PHP ones where it makes sense.
-
-## Logging
-
-Consider PSR-3 compatible component.
 
 ## Cache
 
