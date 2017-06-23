@@ -65,6 +65,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 # 2.2
 
 - [ ] Consider introducing PHP 7 strict scalar types everywhere.
+- [ ] Decouple routing from controllers and modules. Allow specifying any class method as a callback for a matching route.
 
 # Random ideas
 
@@ -78,7 +79,6 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - When triggering events, pass data as a separate argument instead of a part of event object (commonly referred to as inconvenient).
 - Extract `findIdentityByAccessToken` from `IdentityInterface` (looks weird when it's not implemented in all web apps).
 - Try to eliminate `Object` and `Component` turning these into traits. Could extract AccessorTrait, EventTrait etc. Alternatively we can drop accessors. Will get [PSR-2](https://github.com/yiisoft/yii2/issues/11956) and stricter interfaces in exchange additionally to possibility to get more performance.
-- Decouple routing from controllers and modules. Allow specifying any class method as a callback for a matching route.
 
 ## Web
 
@@ -92,10 +92,6 @@ Consider PSR-7 compatible middleware.
 
 - Avoid rule duplication in model/form model.
 - Use HTML-5 data attributes to specify validation rules + global validation script that doesn't require additional config.
-
-## AR
-
-- Refactor to use less traits.
 
 ## Globals
 
