@@ -24,7 +24,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] [Re-write Gii JavaScript not to use jQuery](https://github.com/yiisoft/yii2-gii/issues/282).
 - [ ] [Re-write Debug JavaScript not to use jQuery](https://github.com/yiisoft/yii2-debug/issues/246).
 - [ ] Make core jQuery-free.
-- [ ] Move `MaskedInput` into separate repository.
+- [ ] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
 - [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
 - [ ] Remove dependencies on any clientside libraries.
 - [ ] Extract PJAX into extension.
