@@ -18,6 +18,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] Remove everything marked as `@deprecated`.
 - [ ] Use `password_hash()` instead of Security methods for passwords.
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
+- [ ] [Error handler](https://github.com/yiisoft/yii2/issues/14348).
 
 ## Client side
 
