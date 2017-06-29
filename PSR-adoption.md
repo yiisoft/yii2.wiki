@@ -16,7 +16,7 @@ The table below indicates PSRs usage in Yii framework.
 | 11  | Container           | 
 | 12  | Code style          | [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
 | 13  | Hypermedia Links    |
-| 14  | Events              | [#11389](https://github.com/yiisoft/yii2/issues/11389)
+| 14  | Events              | [#11389](https://github.com/yiisoft/yii2/issues/11389), [#14349](https://github.com/yiisoft/yii2/issues/14349)
 | 15  | HTTP Middlewares    |
 | 16  | Cache               | Could be adopted as both consumer and provider in major versions.
 | 17  | HTTP Factories      |
