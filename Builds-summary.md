@@ -31,3 +31,4 @@ HTTP Client | [![Build Status](https://travis-ci.org/yiisoft/yii2-httpclient.svg
 AuthClient  | [![Build Status](https://travis-ci.org/yiisoft/yii2-authclient.svg?branch=master)](https://travis-ci.org/yiisoft/yii2-authclient)
 Sphinx      | [![Build Status](https://travis-ci.org/yiisoft/yii2-sphinx.svg?branch=master)](https://travis-ci.org/yiisoft/yii2-sphinx)
 ElasticSearch | [![Build Status](https://travis-ci.org/yiisoft/yii2-elasticsearch.svg?branch=master)](https://travis-ci.org/yiisoft/yii2-elasticsearch)
+Queue        | [![Build Status](https://travis-ci.org/yiisoft/yii2-queue.svg?branch=master)](https://travis-ci.org/yiisoft/yii2-queue)
