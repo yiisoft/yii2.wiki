@@ -35,6 +35,10 @@
 - Kiev, Ukraine
 - ElasticSearch extension maintenance
 
+## Roman Zhuravlev, [@zhuravljov](https://github.com/zhuravljov)
+
+- Queue extension maintenance
+
 ## Inactive members
 
 ### Alexey Rogachev, [@arogachev](https://github.com/arogachev)
