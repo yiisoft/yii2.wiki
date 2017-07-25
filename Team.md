@@ -63,32 +63,48 @@
 
 ### Antonio Ramirez, [@tonydspaniard](https://github.com/tonydspaniard)
 
+- Majorca, Balearic Islands, Spain
 - May 2013 - Jun 2014
+- Core framework development
 
 ### Timur Ruziev, [@resurtm](https://github.com/resurtm)
 
+- Almaty, Kazakhstan
 - Mar 2013
+- Core framework development
 
 ### Wei Zhuo, [@xwz](https://github.com/xwz)
 
+- Sydney, Australia
 - Jan 2008 - Dec 2014
+- Project site maintenance and development
 
 ### Sebastián Thierer, [@sebathi](https://github.com/sebathi)
 
+- Argentina
 - Sep 2009 - Dec 2014
+- Component development
 
 ### Jeffrey Winesett, [@jeffwinesett](https://github.com/jeffwinesett)
 
+- Austin, TX, USA
 - Sep 2010 - Dec 2014
+- Documentation and marketing
 
 ### Y!!
 
+- Germany
 - Aug 2010 - May 2012
+- Core framework development
 
 ### Jonah Turnquist
 
+- California, US
 - Sep 2009 - Aug 2010
+- Component development
 
 ### István Beregszászi, [@pestaa](https://github.com/pestaa)
 
+- István Beregszászi
 - Sep 2009 - Mar 2010
+- Core framework development
