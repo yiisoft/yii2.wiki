@@ -1,3 +1,8 @@
+# Yii 2.1
+
+[![Build Status](https://img.shields.io/travis/yiisoft/yii2/2.1.svg)](https://travis-ci.org/yiisoft/yii2/branches)
+
+
 # Yii 2.0
 
 CI     | Status
