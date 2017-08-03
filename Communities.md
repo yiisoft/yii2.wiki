@@ -3,7 +3,7 @@
 - Official [website](http://www.yiiframework.com/) and [forum](http://www.yiiframework.com/forum/)
 - [Main GitHub repository](https://github.com/yiisoft/yii2)
 - [IRC chat](http://www.yiiframework.com/chat/)
-- [Slack](https://join.slack.com/t/yii-community/shared_invite/MjIxMjMxMTk5MTU1LTE1MDE3MDAwMzMtM2VkMTMyMjY1Ng)
+- [Slack](https://join.slack.com/t/yii/shared_invite/MjIxMjMxMTk5MTU1LTE1MDE3MDAwMzMtM2VkMTMyMjY1Ng)
 - [Yii 2 Gitter](https://gitter.im/yiisoft/yii2)
 - [Yii 1.1 Gitter](https://gitter.im/yiisoft/yii)
 - [Facebook](https://www.facebook.com/groups/yiitalk/)
