@@ -39,6 +39,12 @@
 
 - Queue extension maintenance
 
+### Anton Gubarev, [@amarox](https://github.com/amarox)
+
+- Russia
+- member since Aug 2017
+- Twig extension maintenance
+
 ## Inactive members
 
 ### Alexey Rogachev, [@arogachev](https://github.com/arogachev)
