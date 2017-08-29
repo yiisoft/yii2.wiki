@@ -18,5 +18,5 @@ The table below indicates PSRs usage in Yii framework.
 | 13  | Hypermedia Links    |
 | 14  | Events              | [#11389](https://github.com/yiisoft/yii2/issues/11389), [#14349](https://github.com/yiisoft/yii2/issues/14349)
 | 15  | HTTP Middlewares    |
-| 16  | Cache               | Planned for 2.1: [#14622](https://github.com/yiisoft/yii2/pull/14622)
+| 16  | Cache               | Supported in 2.1.
 | 17  | HTTP Factories      |
