@@ -5,7 +5,7 @@ The table below indicates PSRs usage in Yii framework.
 | 0   | Autoloading         | Deprecated standard.
 | 1   | Code Style          | [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
 | 2   | Code Style          | [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
-| 3   | Logger              | Supported as consumer [via extension](https://github.com/samdark/yii2-psr-log-target). Mentioned in logging guide. See [#13641](https://github.com/yiisoft/yii2/pull/13641), [#13706](https://github.com/yiisoft/yii2/pull/13706), [#13702](https://github.com/yiisoft/yii2/issues/13702). Work in progress for 2.1 in [#14611](https://github.com/yiisoft/yii2/pull/14611).
+| 3   | Logger              | Implemented in 2.1. Supported in 2.0 as consumer [via extension](https://github.com/samdark/yii2-psr-log-target).
 | 4   | Autoloading         | Supported.
 | 5   | PHPDoc              | Plan is to finish the standard and then follow it. Partially supported. We're writing phpdoc according to support in PhpStorm and NetBeans IDEs. [#11635](https://github.com/yiisoft/yii2/issues/11635)
 | 6   | Cache               | Won't be adopted. See PSR-16.
