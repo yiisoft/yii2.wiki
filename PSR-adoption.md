@@ -9,7 +9,7 @@ The table below indicates PSRs usage in Yii framework.
 | 4   | Autoloading         | Implemented.
 | 5   | PHPDoc              | Plan is to finish the standard and then follow it. Partially supported. We're writing phpdoc according to support in PhpStorm and NetBeans IDEs. [#11635](https://github.com/yiisoft/yii2/issues/11635)
 | 6   | Cache               | Won't be adopted. See PSR-16.
-| 7   | HTTP Message        | [#13763](https://github.com/yiisoft/yii2/pull/13763), [#10824](https://github.com/yiisoft/yii2/issues/10824), [#10833](https://github.com/yiisoft/yii2/pull/10833), [#11328](https://github.com/yiisoft/yii2/issues/11328)
+| 7   | HTTP Message        | Implemented in 2.1.
 | 8   | Huggable            | It was a joke. Won't be adopted.
 | 9   | Security Advisories |
 | 10  | Security Reporting  |
