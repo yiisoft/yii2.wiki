@@ -13,7 +13,7 @@ The table below indicates PSRs usage in Yii framework.
 | 8   | Huggable            | It was a joke. Won't be adopted.
 | 9   | Security Advisories |
 | 10  | Security Reporting  |
-| 11  | Container           | 
+| 11  | Container           | [#14112](https://github.com/yiisoft/yii2/issues/14112)
 | 12  | Code style          | Plan is to finish the standard and then follow it. [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
 | 13  | Hypermedia Links    |
 | 14  | Events              | [#11389](https://github.com/yiisoft/yii2/issues/11389), [#14349](https://github.com/yiisoft/yii2/issues/14349)
