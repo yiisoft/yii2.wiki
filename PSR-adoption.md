@@ -6,7 +6,7 @@ The table below indicates PSRs usage in Yii framework.
 | 1   | Code Style          | [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
 | 2   | Code Style          | [Partially adopted](https://github.com/yiisoft/yii2/blob/master/docs/internals/core-code-style.md).
 | 3   | Logger              | Implemented in 2.1. Supported in 2.0 as consumer [via extension](https://github.com/samdark/yii2-psr-log-target).
-| 4   | Autoloading         | Implemented.
+| 4   | Autoloading         | 2.0 uses PSR-4 compatible autoloader. 2.1 uses Composer autoloader.
 | 5   | PHPDoc              | Plan is to finish the standard and then follow it. Partially supported. We're writing phpdoc according to support in PhpStorm and NetBeans IDEs. [#11635](https://github.com/yiisoft/yii2/issues/11635)
 | 6   | Cache               | Won't be adopted. See PSR-16.
 | 7   | HTTP Message        | Implemented in 2.1.
