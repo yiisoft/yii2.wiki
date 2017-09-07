@@ -4,19 +4,18 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Infrastructure
 
-- [x] Switch to 2.1.x.x SemVer release tagging.
+- [x] Switch to 2.1.x.x SemVer-like release tagging.
 - [ ] Soft-deprecate 2.0 after releasing 2.1 (no new features, bugfixes only).
 - [ ] Announce LTS.
 
 ## Requirements
 
 - [ ] [Raise requirements to PHP 7.1](https://github.com/yiisoft/yii2/issues/11397).
-- [ ] Drop HHVM support.
+- [x] Drop HHVM support.
 
 ## Cleanup
 
 - [ ] Remove everything marked as `@deprecated`.
-- [ ] Use `password_hash()` instead of Security methods for passwords.
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
 - [ ] [Error handler](https://github.com/yiisoft/yii2/issues/14348).
 
@@ -25,15 +24,15 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] [Re-write Gii JavaScript not to use jQuery](https://github.com/yiisoft/yii2-gii/issues/282).
 - [ ] [Re-write Debug JavaScript not to use jQuery](https://github.com/yiisoft/yii2-debug/issues/246).
 - [ ] Make core jQuery-free.
-- [ ] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
+- [x] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
 - [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
 - [ ] Remove dependencies on any clientside libraries.
-- [ ] Extract PJAX into extension.
+- [ ] Remove PJAX support.
 
 ## Security
 
-- [ ] Remove custom random number generation in favor of what's in PHP 7.
-- [ ] Remove custom bcrypt password hashing in favor of what's in PHP 7.
+- [x] Remove custom random number generation in favor of what's in PHP 7.
+- [x] Remove custom bcrypt password hashing in favor of what's in PHP 7.
 
 ## Databases
 
@@ -46,8 +45,11 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Logging
 
-- [ ] Separate profiling and logging.
-- [ ] Check if we can drop our own logging in favor of Monolog.
+- [x] Separate profiling and logging.
+
+## Cache
+
+- [x] PSR compatibility.
 
 ## Request
 
@@ -114,11 +116,6 @@ Consider PSR-7 compatible middleware.
 ## Decoupling
 
 Consider decoupling components from framework making them general purpose PHP ones where it makes sense.
-
-## Cache
-
-- https://stackoverflow.com/questions/34008096/why-yii2-uses-abbreviated-methods-names-in-yii-caching-cache/34015634
-- Consider PSR cache.
 
 # Candidates for core-independent general PHP packages
 
