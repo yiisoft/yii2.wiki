@@ -2,7 +2,7 @@
 
 ### Alexander Makarov, [@samdark](https://github.com/samdark)
 
-- Russia
+- Russia, Voronezh
 - member since Mar 2010
 - Core framework development
 
