@@ -1,6 +1,6 @@
 Welcome to the Yii developers wiki!
 
-- [Plan for next major versions](https://github.com/yiisoft/yii2/wiki/Plan-for-next-major-versions)
+- [Roadmap](https://github.com/yiisoft/yii2/wiki/Roadmap)
 - [PSR adoption](https://github.com/yiisoft/yii2/wiki/PSR-adoption)
 
 ## Build status
