@@ -1,12 +1,25 @@
-These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/milestones/2.1.x) about good to have in Yii 2.1 things.
+These are main plans that are additional to [open issues](https://github.com/yiisoft/yii2/milestones/2.1.0).
 
-# 2.1
+# 2.0
+
+### 2.0.14 (1st quarter of 2018)
+
+Will be last release with features and enhancements the last one that will be merged into 2.1 directly.
+
+### 2.0.15 (2nd quarter of 2018)
+
+- Since this release main focus is bug fixing.
+- No full-branch merges into 2.1.
+- No enhancements are accepted.
+  
+### 2.0.16 (3rd quarter of 2018)
+
+# 2.1 (first half of 2018)
 
 ## Infrastructure
 
 - [x] Switch to 2.1.x.x SemVer-like release tagging.
-- [ ] Soft-deprecate 2.0 after releasing 2.1 (no new features, bugfixes only).
-- [ ] Announce LTS.
+- [x] Soft-deprecate 2.0.
 
 ## Requirements
 
@@ -18,6 +31,9 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] Remove everything marked as `@deprecated`.
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
 - [ ] [Error handler](https://github.com/yiisoft/yii2/issues/14348).
+- [ ] Remove PJAX support.
+- [ ] Remove Cubrid support.
+- [ ] Extract `findIdentityByAccessToken` from `IdentityInterface` (looks weird when it's not implemented in all web apps).
 
 ## Client side
 
@@ -27,7 +43,6 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [x] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
 - [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
 - [ ] Remove dependencies on any clientside libraries.
-- [ ] Remove PJAX support.
 
 ## Security
 
@@ -39,7 +54,6 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] Implement `change()` for migrations.
 - [ ] Move MSSQL into extension.
 - [ ] Move Oracle into extension.
-- [ ] Remove Cubrid support.
 - [ ] Implement upsert.
 - [ ] Implement batch w/ ignore.
 
@@ -53,6 +67,7 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 
 ## Request
 
+- [ ] Consider PSR-7 compatible middleware.
 - [ ] Add `$request->getFile($name)` that returns `UploadedFile` instance.
 
 ## Features
@@ -65,66 +80,21 @@ These are thoughts additional to [open issues](https://github.com/yiisoft/yii2/m
 - [ ] Implement more sophisticated basic template.
 - [ ] Drop advanced template?
 
-# 2.2
-
-- [ ] Consider introducing PHP 7 strict scalar types everywhere.
-- [ ] Decouple routing from controllers and modules. Allow specifying any class method as a callback for a matching route.
-
-# Random ideas
-
-## Core
-
-- Merge `components` and DI container configs.
-- More interfaces, stricter type hinting.
-- See if it's possible to use [SuperClosure](https://github.com/jeremeamia/super_closure) to simplify serialization code / solve quirks.
-- Keep behaviors. It's not possible to attach traits runtime.
-- [finalize classes where possible](https://ocramius.github.io/blog/when-to-declare-classes-final/).
-- When triggering events, pass data as a separate argument instead of a part of event object (commonly referred to as inconvenient).
-- Extract `findIdentityByAccessToken` from `IdentityInterface` (looks weird when it's not implemented in all web apps).
-- Try to eliminate `Object` and `Component` turning these into traits. Could extract AccessorTrait, EventTrait etc. Alternatively we can drop accessors. Will get [PSR-2](https://github.com/yiisoft/yii2/issues/11956) and stricter interfaces in exchange additionally to possibility to get more performance.
-
-## Web
-
-Consider PSR-7 compatible middleware.
-
-## Application templates
-
-- Get rid of init script. It's not really matches what most people are expecting from it.
-
-## Models
-
-- Avoid rule duplication in model/form model.
-- Use HTML-5 data attributes to specify validation rules + global validation script that doesn't require additional config.
-
-## Globals
-
-- Move methods from Yii class into helpers. For example, `Yii::getAlias()` could be `FileHelper::getAlias()`.
-
-## Environments
-
-- Use [dotenv](https://github.com/vlucas/phpdotenv) or alike approach.
-- Adjust YII_ENV and other environment related stuff in framework core.
-
-## Translations
+## i18n
 
 - Use `_` instead of `-`. Or other way around for view files, message files etc.
 
-## Bootstrap extension
+# 2.2 (late 2018)
 
-- Remove all widgets that doing things that could be done simpler via plain HTML.
+- [ ] Announce LTS.
+- [ ] PHP 7 strict scalar types everywhere.
+- [ ] Decouple routing from controllers and modules. Allow specifying any class method as a callback for a matching route.
+- [ ] Merge `components` and DI container configs.
+- [ ] Try to eliminate `Object` and `Component` turning these into traits. Could extract AccessorTrait, EventTrait etc. Alternatively we can drop accessors. Will get [PSR-2](https://github.com/yiisoft/yii2/issues/11956) and stricter interfaces in exchange additionally to possibility to get more performance.
+- [ ] When triggering events, pass data as a separate argument instead of a part of event object (commonly referred to as inconvenient).
+- [ ] Move methods from Yii class into helpers. For example, `Yii::getAlias()` could be `FileHelper::getAlias()`.
+- [ ] Use HTML-5 data attributes to specify validation rules + global validation script that doesn't require additional config.
 
-## Decoupling
+# Bootstrap extension
 
-Consider decoupling components from framework making them general purpose PHP ones where it makes sense.
-
-# Candidates for core-independent general PHP packages
-
-- Cache
-- Migrations
-- Events?
-- Captcha
-- Console
-- i18n
-- log
-- mutex
-- RBAC
+- [ ] Remove all widgets that doing things that could be done simpler via plain HTML.
