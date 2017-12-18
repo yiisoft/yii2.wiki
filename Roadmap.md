@@ -14,6 +14,14 @@ Will be last release with features and enhancements the last one that will be me
   
 ### 2.0.16 (3rd quarter of 2018)
 
+- Bugfixes.
+
+### 2.0.17 (4th quarter of 2018)
+
+- Bugfixes.
+- Announce bugfixes EOL (a year more?).
+- Security fixes only.
+
 # 2.1 (first half of 2018)
 
 ## Infrastructure
