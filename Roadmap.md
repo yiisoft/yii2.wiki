@@ -76,7 +76,7 @@ Will be last release with features and enhancements the last one that will be me
 ## Request
 
 - [ ] Consider PSR-7 compatible middleware.
-- [ ] Add `$request->getFile($name)` that returns `UploadedFile` instance.
+- [x] Add `$request->getFile($name)` that returns `UploadedFile` instance.
 
 ## Features
 
