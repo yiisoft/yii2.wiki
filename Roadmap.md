@@ -90,7 +90,7 @@ Will be last release with features and enhancements the last one that will be me
 
 ## i18n
 
-- Use `_` instead of `-`. Or other way around for view files, message files etc.
+- [ ] Use `-` instead of `_` for view files, message files etc. [See #8057](https://github.com/yiisoft/yii2/pull/8057)
 
 # 2.2 (late 2018)
 
