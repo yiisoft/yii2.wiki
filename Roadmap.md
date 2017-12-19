@@ -60,7 +60,7 @@ Will be last release with features and enhancements the last one that will be me
 ## Databases
 
 - [ ] Move MSSQL into extension: https://github.com/yiisoft/yii2-mssql
-- [ ] Move Oracle into extension: https://github.com/yiisoft/yii2-oracle/
+- [ ] Move Oracle into extension: https://github.com/yiisoft/yii2-oracle
 - [ ] Implement upsert.
 - [ ] Implement batch w/ ignore.
 
