@@ -59,7 +59,6 @@ Will be last release with features and enhancements the last one that will be me
 
 ## Databases
 
-- [ ] Implement `change()` for migrations.
 - [ ] Move MSSQL into extension.
 - [ ] Move Oracle into extension.
 - [ ] Implement upsert.
@@ -77,10 +76,6 @@ Will be last release with features and enhancements the last one that will be me
 
 - [ ] Consider PSR-7 compatible middleware.
 - [x] Add `$request->getFile($name)` that returns `UploadedFile` instance.
-
-## Features
-
-- [ ] Introduce configuration manager.
 
 ## App templates
 
@@ -102,6 +97,11 @@ Will be last release with features and enhancements the last one that will be me
 - [ ] When triggering events, pass data as a separate argument instead of a part of event object (commonly referred to as inconvenient).
 - [ ] Move methods from Yii class into helpers. For example, `Yii::getAlias()` could be `FileHelper::getAlias()`.
 - [ ] Use HTML-5 data attributes to specify validation rules + global validation script that doesn't require additional config.
+
+## Features
+
+- [ ] Introduce configuration manager.
+- [ ] Implement `change()` for migrations.
 
 # Bootstrap extension
 
