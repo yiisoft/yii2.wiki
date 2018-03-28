@@ -45,9 +45,7 @@ Will be last release with features and enhancements the last one that will be me
 
 ## Client side
 
-- [ ] [Re-write Gii JavaScript not to use jQuery](https://github.com/yiisoft/yii2-gii/issues/282).
-- [ ] [Re-write Debug JavaScript not to use jQuery](https://github.com/yiisoft/yii2-debug/issues/246).
-- [ ] Make core jQuery-free.
+- [x] Make core jQuery-free.
 - [x] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
 - [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
 - [ ] Remove dependencies on any clientside libraries.
@@ -106,3 +104,11 @@ Will be last release with features and enhancements the last one that will be me
 # Bootstrap extension
 
 - [ ] Remove all widgets that doing things that could be done simpler via plain HTML.
+
+# Gii extension
+
+- [ ] [Re-write Gii JavaScript not to use jQuery](https://github.com/yiisoft/yii2-gii/issues/282).
+
+# Debug extension
+
+- [ ] [Re-write Debug JavaScript not to use jQuery](https://github.com/yiisoft/yii2-debug/issues/246).
