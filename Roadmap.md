@@ -39,8 +39,8 @@ Will be last release with features and enhancements the last one that will be me
 - [ ] [Remove everything marked as `@deprecated`](https://github.com/yiisoft/yii2/issues/15957).
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
 - [ ] [Error handler](https://github.com/yiisoft/yii2/issues/14348).
-- [ ] Remove PJAX support.
-- [ ] Remove Cubrid support.
+- [x] Remove PJAX support.
+- [x] Remove Cubrid support.
 - [ ] Extract `findIdentityByAccessToken` from `IdentityInterface` (looks weird when it's not implemented in all web apps).
 
 ## Client side
