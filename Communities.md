@@ -35,3 +35,7 @@
 
 - [Facebook](https://www.facebook.com/groups/yii.indonesia/)
 - [Telegram](https://t.me/YiiFrameworkIndonesia)
+
+## Chinese
+
+- http://www.yiichina.com/
