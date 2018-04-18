@@ -8,7 +8,8 @@
 CI     | Status
 -------|-------
 Travis | [![Build Status](https://img.shields.io/travis/yiisoft/yii2.svg)](http://travis-ci.org/yiisoft/yii2)
-GitLab | [![build status](https://gitlab.com/yiisoft/yii2/badges/master/build.svg)](https://gitlab.com/yiisoft/yii2/pipelines)
+GitLab | [![Build status](https://gitlab.com/yiisoft/yii2/badges/master/build.svg)](https://gitlab.com/yiisoft/yii2/pipelines)
+AppVeyor (Windows) | [![Build status](https://ci.appveyor.com/api/projects/status/github/yiisoft/yii2?svg=true)](https://ci.appveyor.com/project/samdark/yii2/)
 
 # Yii 2.0 Application Templates
 
