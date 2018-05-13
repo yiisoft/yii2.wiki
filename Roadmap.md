@@ -31,12 +31,12 @@ Will be last release with features and enhancements the last one that will be me
 
 ## Requirements
 
-- [ ] [Raise requirements to PHP 7.1](https://github.com/yiisoft/yii2/issues/11397).
+- [x] [Raise requirements to PHP 7.1](https://github.com/yiisoft/yii2/issues/11397).
 - [x] Drop HHVM support.
 
 ## Cleanup
 
-- [ ] [Remove everything marked as `@deprecated`](https://github.com/yiisoft/yii2/issues/15957).
+- [x] [Remove everything marked as `@deprecated`](https://github.com/yiisoft/yii2/issues/15957).
 - [ ] See if more PHP 7.1 features could be used and more compatibility hacks removed.
 - [ ] [Error handler](https://github.com/yiisoft/yii2/issues/14348).
 - [x] Remove PJAX support.
@@ -48,7 +48,7 @@ Will be last release with features and enhancements the last one that will be me
 - [x] Make core jQuery-free.
 - [x] [Move `MaskedInput` into separate repository](https://github.com/yiisoft/yii2-maskedinput).
 - [x] Make fxp composer plugin optional. Describe how to use asset packagist instead.
-- [ ] Remove dependencies on any clientside libraries.
+- [x] Remove dependencies on any clientside libraries.
 
 ## Security
 
@@ -57,8 +57,8 @@ Will be last release with features and enhancements the last one that will be me
 
 ## Databases
 
-- [ ] Move MSSQL into extension: https://github.com/yiisoft/yii2-mssql
-- [ ] Move Oracle into extension: https://github.com/yiisoft/yii2-oracle
+- [x] Move MSSQL into extension: https://github.com/yiisoft/yii2-mssql
+- [x] Move Oracle into extension: https://github.com/yiisoft/yii2-oracle
 - [ ] Implement upsert.
 - [ ] Implement batch w/ ignore.
 
