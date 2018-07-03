@@ -1,6 +1,6 @@
 Welcome to the Yii developers wiki!
 
-- [Roadmap](https://github.com/yiisoft/yii2/wiki/Roadmap)
+- [Roadmap](https://github.com/yiisoft/yii2/blob/master/ROADMAP.md)
 - [PSR adoption](https://github.com/yiisoft/yii2/wiki/PSR-adoption)
 
 ## Build status
