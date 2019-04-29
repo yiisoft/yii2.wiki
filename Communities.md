@@ -39,3 +39,7 @@
 ## Chinese
 
 - http://www.yiichina.com/
+
+## Uzbek
+
+- [Telegram](https://t.me/yiiframework_uz)
